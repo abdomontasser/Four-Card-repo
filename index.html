@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="CSS/Style.css" />
+    <title>Four Cards</title>
+  </head>
+  <body>
+    <!-- header  -->
+    <div class="flex flex-col items-center justify-center gap-2 mt-8 px-4">
+      <h3 class="text-2xl md:text-4xl text-gray-400 text-center">
+        Reliable, efficient delivery
+      </h3>
+
+      <h2 class="text-2xl md:text-4xl text-slate-500 font-bold text-center">
+        Powered by Technology
+      </h2>
+
+      <p class="text-gray-500 text-center text-base md:text-xl max-w-xl">
+        Our Artificial Intelligence powered tools use millions of project data
+        points to ensure that your project is successful.
+      </p>
+    </div>
+
+    <!-- end of header  -->
+
+    <!-- seperator  -->
+
+    <div
+      class="cards-container grid grid-cols-1 md:grid-cols-3 gap-5 mx-auto p-4 mt-10"
+    >
+      <div class="card card-1 shadow-xl col-span-1 self-center">
+        <h4>Supervisor</h4>
+        <p>Monitors activity to identify project roadblocks</p>
+        <img src="images/icon-supervisor.svg" alt="Supervisor-image" />
+      </div>
+      <!-- sep  -->
+      <div class="cards-in-col col-span-1">
+        <div class="card card-2 shadow-xl">
+          <h4>Team Builder</h4>
+          <p>
+            Scans our talent network to create the optimal team for your project
+          </p>
+          <img src="images/icon-team-builder.svg" alt="team-builder-image" />
+        </div>
+        <div class="card card-3 shadow-xl">
+          <h4>Karma</h4>
+          <p>Regularly evaluates our talent to ensure quality</p>
+          <img src="images/icon-karma.svg" alt="karma-image" />
+        </div>
+      </div>
+      <!-- sep  -->
+      <div class="card card-4 shadow-xl col-span-1 self-center">
+        <h4>Calculator</h4>
+        <p>Uses data from past projects to provide better delivery estimates</p>
+        <img src="images/icon-calculator.svg" alt="calculator-image" />
+      </div>
+    </div>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </body>
+</html>
